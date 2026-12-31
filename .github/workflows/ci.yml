@@ -1,0 +1,17 @@
+name: Assessment tests
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -v
+      - run: python assessment.py examples/evidence.json --format markdown --output /tmp/assessment.md
+      - run: diff -u reports/example-assessment.md /tmp/assessment.md

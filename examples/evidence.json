@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "scope": "synthetic-local",
+  "cases": [
+    {
+      "case_id": "CASE-001",
+      "component": "profile-link",
+      "baseline": {
+        "render_context": "url",
+        "untrusted_input": true,
+        "contextual_encoding": false,
+        "html_sanitized": true,
+        "url_allowlisted": false,
+        "safe_dom_api": false,
+        "restrictive_csp": true
+      },
+      "retest": {
+        "render_context": "url",
+        "untrusted_input": true,
+        "contextual_encoding": true,
+        "html_sanitized": true,
+        "url_allowlisted": true,
+        "safe_dom_api": true,
+        "restrictive_csp": true
+      }
+    },
+    {
+      "case_id": "CASE-002",
+      "component": "message-preview",
+      "baseline": {
+        "render_context": "url",
+        "untrusted_input": true,
+        "contextual_encoding": false,
+        "html_sanitized": true,
+        "url_allowlisted": false,
+        "safe_dom_api": false,
+        "restrictive_csp": true
+      },
+      "retest": {
+        "render_context": "url",
+        "untrusted_input": true,
+        "contextual_encoding": true,
+        "html_sanitized": true,
+        "url_allowlisted": true,
+        "safe_dom_api": false,
+        "restrictive_csp": true
+      }
+    },
+    {
+      "case_id": "CASE-003",
+      "component": "search-result",
+      "baseline": {
+        "render_context": "url",
+        "untrusted_input": true,
+        "contextual_encoding": true,
+        "html_sanitized": true,
+        "url_allowlisted": true,
+        "safe_dom_api": true,
+        "restrictive_csp": true
+      },
+      "retest": {
+        "render_context": "url",
+        "untrusted_input": true,
+        "contextual_encoding": true,
+        "html_sanitized": true,
+        "url_allowlisted": true,
+        "safe_dom_api": true,
+        "restrictive_csp": false
+      }
+    },
+    {
+      "case_id": "CASE-004",
+      "component": "profile-link",
+      "baseline": {
+        "render_context": "url",
+        "untrusted_input": true,
+        "contextual_encoding": false,
+        "html_sanitized": true,
+        "url_allowlisted": false,
+        "safe_dom_api": false,
+        "restrictive_csp": true
+      },
+      "retest": null
+    }
+  ]
+}
